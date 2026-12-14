@@ -1,3 +1,8 @@
+<img width="5712" height="4284" alt="IMG_0876" src="https://github.com/user-attachments/assets/29b3c42b-3196-4f7d-a97c-ea36c2a9e32d" />
+<img width="5712" height="4284" alt="IMG_0877" src="https://github.com/user-attachments/assets/3af120de-1315-4eee-ab15-c08ca80e22c7" />
+
+
+
 # crawler
 
 Control for my RC rock crawler. It boots into hand driving off a Bluetooth
