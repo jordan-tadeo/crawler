@@ -59,7 +59,7 @@ def test_the_host_override_is_still_there():
 
 
 def test_the_foxglove_url_is_the_name_too():
-    assert f"ws://{CAR_NAME}:8765" in read("README.md")
+    assert f"ws://{CAR_NAME}:8765" in read("docs/OPERATIONS.md")
     assert f"ws://{CAR_NAME}:8765" in read("crawler/telemetry/telemetry.py")
 
 

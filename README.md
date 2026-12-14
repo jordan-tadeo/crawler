@@ -33,7 +33,5 @@ cd crawler
 uv run pytest
 ```
 
-On the truck, watch it drive in Foxglove at `ws://jtpi.local:8765`.
-
 **More:** [setup and operation](docs/OPERATIONS.md) ·
 [how the training data works](docs/TRAINING_DATA.md)
