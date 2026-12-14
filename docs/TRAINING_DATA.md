@@ -392,7 +392,7 @@ candidate with that table in its note. It never deploys. A run with nothing
 new takes about 16 s, against about 5 min for the commands below by hand.
 `tools/retrain.py`'s docstring has the details.
 
-By hand, in `~/crawler/train` (see the README):
+By hand, in `~/crawler/train` (see [OPERATIONS.md](OPERATIONS.md)):
 
 ```sh
 python tools/policy_dataset.py data.npz           # every ~/crawler/data/mcap/crawler-record-*.mcap

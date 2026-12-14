@@ -25,6 +25,7 @@ SEARCHED = (
     "crawler/telemetry/telemetry.py",
     "crawler/__main__.py",
     "README.md",
+    "docs/OPERATIONS.md",
     "deploy/mcap_check.py",
     "deploy/install-service.sh",
     "deploy/crawler.service.template",
